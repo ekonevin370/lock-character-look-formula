@@ -8,4 +8,4 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-jackxyz72-lock-the-char
 
 Run: `MAKEFUN_OUTPUT_DIR=/output python3 main.py` — writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`) and prints it.
 
-Bounty: https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976
+Bounty: [make.fun competition](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
